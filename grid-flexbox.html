@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .container{
+        display: grid;
+        grid-template: repeat(3, 1fr) / 1fr 1fr;
+        grid-gap: 2px;
+      }
+
+      .header{
+        display: flex;
+        justify-content: flex-end;
+        grid-column: span 2;
+      }
+
+      .grid-item{
+        padding: 20px;
+        margin-top: 2px;
+        background-color: grey;
+      }
+
+      a{
+        padding-left: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="grid-item header">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div class="grid-item">Grid Item</div>
+      <div class="grid-item">Grid Item</div>
+      <div class="grid-item">Grid Item</div>
+      <div class="grid-item">Grid Item</div>
+    </div>
+  </body>
+</html>

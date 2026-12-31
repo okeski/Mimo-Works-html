@@ -1,0 +1,24 @@
+.con-div{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  background-color: lightskyblue;
+}
+
+.item-1{
+  grid-column: span 2;
+  grid-row: span 3;
+}
+
+.item-2{
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.div-item{
+  background-color: aqua;
+  color: black;
+  padding: 20px;
+  margin: 5px;
+  column-gap: 2px;
+}

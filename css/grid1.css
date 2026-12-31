@@ -1,0 +1,14 @@
+.grid-con{
+  display: grid;
+  grid-template-columns: 50px auto auto;
+  background-color: #E0F6FF;
+  border: 1px dashed black;
+}
+
+.grid-item{
+  background-color: #1E96FF;
+  color: white;
+  text-align: center;
+  margin: 2px;
+  padding: 10px;
+}

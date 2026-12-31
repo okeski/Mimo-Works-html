@@ -1,0 +1,34 @@
+.container{
+  display: grid;
+  background-color: lightblue;
+  border: 1px dashed black;
+  grid-template-areas: 
+  'header header header'
+  'sidebar main main'
+  'footer footer footer';
+  grid-gap: 5px;
+}
+
+.item{
+  background-color: #1e96ff;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+.main{
+  grid-area: main;
+}
+
+.sidebar{
+  grid-area: sidebar;
+}
+
+.header{
+  grid-area: header;
+}
+
+.footer{
+  grid-area: footer;
+}
+
